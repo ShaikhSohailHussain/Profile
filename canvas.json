@@ -1,0 +1,35 @@
+{
+  "artboards": [
+    {
+      "file": "index.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 2750,
+      "title": "A - Architecture Blueprint",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Executive.dc.html",
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 1900,
+      "title": "B - Executive Editorial",
+      "expand": "fill"
+    },
+    {
+      "file": "Console.dc.html",
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 1900,
+      "title": "C - Developer Console",
+      "expand": "fill"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
