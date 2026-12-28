@@ -2,76 +2,140 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Architecture Blueprint sample</title>
-<script src="./_runtime/react.js"></script>
-<script src="./_runtime/react-dom.js"></script>
-<script src="./_runtime/support.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sheikh Sohail Hussain - Technical Architect</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background-color:#0b1626;background-image:linear-gradient(rgba(124,196,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(124,196,255,.06) 1px,transparent 1px);background-size:40px 40px;color:#e8eef7;font-family:Inter,sans-serif;line-height:1.6}
+a{color:#7cc4ff;text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3,.big{font-family:'Space Grotesk',sans-serif;line-height:1.2}
+h1{font-size:clamp(36px,6vw,56px);margin:0}
+h2{font-size:32px;margin:0 0 20px}
+h3{font-size:19px;margin:0 0 10px}
+p{margin:0}
+ul{margin:0;padding-left:18px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px 56px;display:flex;flex-direction:column;gap:64px}
+header,nav,.row{display:flex;flex-wrap:wrap;gap:24px}
+header{justify-content:space-between;padding:24px 0;border-bottom:1px solid #24385a}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero>div{flex:1 1 380px;display:flex;flex-direction:column;gap:20px;min-width:0}
+.muted{color:#b9c7dc}
+.accent{color:#7cc4ff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:#13233d;padding:24px;border-radius:10px}
+.top{border-top:3px solid #7cc4ff}
+.stack{border:1px solid #24385a;border-radius:12px;padding:24px;text-align:center;font-weight:600}
+.box{border:1px dashed #7cc4ff;border-radius:8px;padding:16px;background:#0b1626}
+.core{background:#1b3a66;border-radius:8px;padding:22px}
+.stat{border-left:3px solid #7cc4ff;padding-left:16px}
+.big{font-size:36px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid #3b5580;padding:6px 14px;border-radius:20px}
+.step{border-left:2px solid #3b5580;padding:0 0 18px 22px}
+.cta{background:#1b3a66;border-radius:12px;padding:40px 32px;justify-content:space-between;align-items:center}
+.btn{display:inline-block;background:#7cc4ff;color:#0b1626;font-weight:600;padding:14px 24px;border-radius:6px}
+.ghost{background:none;border:1px solid #7cc4ff;color:#7cc4ff}
+</style>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap">
-<style>body{margin:0}a{color:#7cc4ff;text-decoration:none}a:hover{color:#b8deff}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
-</helmet>
-<div style="background-color:#0b1626;background-image:linear-gradient(rgba(124,196,255,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(124,196,255,0.06) 1px,transparent 1px);background-size:40px 40px;color:#e8eef7;font-family:Inter,sans-serif;min-height:100%">
-<div style="max-width:1120px;margin:0 auto;padding:0 24px 56px;display:flex;flex-direction:column;gap:64px">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:24px 0;border-bottom:1px solid #24385a">
-<strong style="font-family:'Space Grotesk',sans-serif;font-size:20px">Sheikh Sohail Hussain</strong>
-<div style="display:flex;flex-wrap:wrap;gap:28px"><a href="#expertise">Expertise</a><a href="#repos">Repositories</a><a href="#approach">Approach</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+<div class="wrap">
+<header>
+<strong>Sheikh Sohail Hussain</strong>
+<nav><a href="#achievements">Achievements</a><a href="#expertise">Expertise</a><a href="#platforms">Platforms</a><a href="#approach">Approach</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero">
+<div>
+<div class="accent">Technical Architect · Germany</div>
+<h1>Architecture that connects ERP, data and AI</h1>
+<p class="muted">16 years in software engineering, 14 of them on Dynamics AX and Dynamics 365 Finance &amp; Operations. I own technical delivery from blueprinting and Fit/Gap through go-live and support.</p>
+<div class="row"><a class="btn" href="#achievements">See my achievements</a><a class="btn ghost" href="https://www.linkedin.com/in/sheikhsohailhussain/">Connect on LinkedIn</a></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div style="flex:1 1 480px;display:flex;flex-direction:column;gap:20px">
-<div style="color:#7cc4ff;font-weight:600">Enterprise Architect · Germany</div>
-<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:1.08">Architecture that connects ERP, data and AI</h1>
-<p style="margin:0;font-size:18px;line-height:1.6;color:#b9c7dc">16+ years in software, with a focus on Microsoft Dynamics 365 Finance &amp; Operations, enterprise integration and data platforms.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px"><a href="#expertise" style="background:#7cc4ff;color:#0b1626;font-weight:600;padding:14px 24px;border-radius:6px">See my expertise</a><a href="https://www.linkedin.com/in/sheikhsohailhussain/" style="border:1px solid #7cc4ff;padding:13px 24px;border-radius:6px;font-weight:600">Connect on LinkedIn</a></div>
+<div class="stack">
+<div class="box"><div class="accent">SOURCE SYSTEMS</div>Custom apps · CRM · eCommerce · HR · ERPs</div>
+<div class="accent">↕ APIs · Middleware · Service Bus ↕</div>
+<div class="core">Dynamics 365 Finance &amp; Operations</div>
+<div class="accent">↕ Data integration ↕</div>
+<div class="box"><div class="accent">INSIGHT</div>Microsoft Fabric · Databricks · AI agents</div>
 </div>
-<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:10px;border:1px solid #24385a;border-radius:12px;padding:24px;text-align:center;font-weight:600">
-<div style="border:1px dashed #7cc4ff;padding:16px;border-radius:8px;background:#0b1626"><div style="font-size:13px;color:#7cc4ff;margin-bottom:6px">SOURCE SYSTEMS</div>Custom apps · CRM · Third-party ERPs</div>
-<div style="color:#7cc4ff">↕ APIs · Logic Apps · Service Bus ↕</div>
-<div style="background:#1b3a66;padding:22px;border-radius:8px"><div style="font-size:13px;color:#b8deff;margin-bottom:6px">CORE ERP</div>Dynamics 365 Finance &amp; Operations</div>
-<div style="color:#7cc4ff">↕ Data integration ↕</div>
-<div style="border:1px dashed #f2b85b;padding:16px;border-radius:8px;background:#0b1626"><div style="font-size:13px;color:#f2b85b;margin-bottom:6px">INSIGHT</div>Microsoft Fabric · Databricks · Analytics</div>
-</div>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px"><div style="border-left:3px solid #7cc4ff;padding-left:16px"><div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">16+</div><div style="color:#b9c7dc">years in software</div></div><div style="border-left:3px solid #7cc4ff;padding-left:16px"><div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">D365</div><div style="color:#b9c7dc">Finance &amp; Operations focus</div></div><div style="border-left:3px solid #7cc4ff;padding-left:16px"><div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">MB-500</div><div style="color:#b9c7dc">F&amp;O Developer certified</div></div><div style="border-left:3px solid #7cc4ff;padding-left:16px"><div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">MB-300</div><div style="color:#b9c7dc">Core F&amp;O exam</div></div></div>
-<div id="expertise" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
-<div style="background:#13233d;padding:24px;border-radius:10px"><h2 style="margin:0 0 12px;font-size:20px">Microsoft Ecosystem</h2><p style="margin:0;line-height:1.7;color:#b9c7dc">D365 F&amp;O and AX 2012, Azure, Power Apps, Power Automate, Microsoft 365 Copilot</p></div>
-<div style="background:#13233d;padding:24px;border-radius:10px"><h2 style="margin:0 0 12px;font-size:20px">Enterprise Integration</h2><p style="margin:0;line-height:1.7;color:#b9c7dc">Custom systems and large ERPs; real-time, async, batch and file-based patterns</p></div>
-<div style="background:#13233d;padding:24px;border-radius:10px"><h2 style="margin:0 0 12px;font-size:20px">Data &amp; Analytics</h2><p style="margin:0;line-height:1.7;color:#b9c7dc">Microsoft Fabric, Databricks, data lake, BYOD, migration and reporting architecture</p></div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-<strong style="margin-right:8px">Languages and frameworks</strong>
-<span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">C#</span><span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">Python</span><span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">JavaScript</span><span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">Angular</span><span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">React</span><span style="border:1px solid #3b5580;padding:8px 14px;border-radius:20px">Node.js</span>
-</div>
-<div id="approach" style="display:flex;flex-direction:column;gap:20px"><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px">How I work</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px"><div style="background:#13233d;border-top:3px solid #7cc4ff;padding:22px;border-radius:8px"><div style="color:#7cc4ff;font-weight:600">01</div><h3 style="margin:8px 0;font-size:19px">Blueprint</h3><p style="margin:0;line-height:1.6;color:#b9c7dc">Fit/Gap assessment, solution design and architecture decisions.</p></div><div style="background:#13233d;border-top:3px solid #7cc4ff;padding:22px;border-radius:8px"><div style="color:#7cc4ff;font-weight:600">02</div><h3 style="margin:8px 0;font-size:19px">Integrate</h3><p style="margin:0;line-height:1.6;color:#b9c7dc">APIs, Azure services, middleware and data migration.</p></div><div style="background:#13233d;border-top:3px solid #7cc4ff;padding:22px;border-radius:8px"><div style="color:#7cc4ff;font-weight:600">03</div><h3 style="margin:8px 0;font-size:19px">Govern</h3><p style="margin:0;line-height:1.6;color:#b9c7dc">Design and code reviews, standards, risk and release control.</p></div><div style="background:#13233d;border-top:3px solid #7cc4ff;padding:22px;border-radius:8px"><div style="color:#7cc4ff;font-weight:600">04</div><h3 style="margin:8px 0;font-size:19px">Optimize</h3><p style="margin:0;line-height:1.6;color:#b9c7dc">Performance of applications, databases and high-volume processing.</p></div></div></div>
-<div id="repos" style="display:flex;flex-direction:column;gap:20px">
-<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px">Public repositories</h2>
-<p style="margin:0;color:#b9c7dc">Loaded live from GitHub on the real site. Cards below are placeholders.</p>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><sc-for list="{{ filters }}" as="f" hint-placeholder-count="4"><button onClick="{{ f.pick }}" aria-pressed="{{ f.on }}" style="min-height:44px;padding:0 20px;border-radius:22px;border:1px solid #7cc4ff;background:{{ f.bg }};color:{{ f.fg }};font-weight:600;font-family:inherit;cursor:pointer">{{ f.label }}</button></sc-for></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px"><sc-for list="{{ repos }}" as="r" hint-placeholder-count="3"><div style="background:#0b1626;border:1px solid #3b5580;padding:22px;border-radius:10px;line-height:1.8"><strong>[Repository name]</strong><br>[Short description]<br><span style="color:#f2b85b">{{ r.lang }} · ★ [stars]</span></div></sc-for></div>
-</div>
-<div id="journey" style="display:flex;flex-direction:column;gap:14px;line-height:1.6">
-<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px">Journey</h2>
-<div style="border-left:2px solid #3b5580;padding:0 0 12px 22px"><div style="color:#7cc4ff;font-weight:600">2021 – now</div><strong style="font-size:18px">Technical Architect · Germany</strong><div style="color:#b9c7dc">D365 F&amp;O architecture, integration, Fabric reporting and AI evaluation.</div></div><div style="border-left:2px solid #3b5580;padding:0 0 12px 22px"><div style="color:#7cc4ff;font-weight:600">2019 – 2021</div><strong style="font-size:18px">Associate Technical Architect · Visionet Systems</strong><div style="color:#b9c7dc">Led development and support teams, including delivery for TeamViewer.</div></div><div style="border-left:2px solid #3b5580;padding:0 0 12px 22px"><div style="color:#7cc4ff;font-weight:600">2015 – 2019</div><strong style="font-size:18px">Lead Technical Consultant · Systems Limited</strong><div style="color:#b9c7dc">Dynamics AX and F&amp;O solutions, including US client projects.</div></div><div style="border-left:2px solid #3b5580;padding:0 0 12px 22px"><div style="color:#7cc4ff;font-weight:600">2010 – 2015</div><strong style="font-size:18px">Software Engineer to Team Lead · Karachi</strong><div style="color:#b9c7dc">.NET, Dynamics AX 2012, SQL and Web APIs.</div></div>
-<div style="color:#f2b85b">Certified: MB-500 · MB-300</div>
-</div>
-<div id="contact" style="background:#1b3a66;border-radius:12px;padding:40px 32px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center"><div><h2 style="margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:28px">Planning an ERP or integration programme?</h2><div>Let us talk about the architecture.</div></div><a href="https://www.linkedin.com/in/sheikhsohailhussain/" style="background:#ffffff;color:#0b1626;font-weight:600;padding:14px 24px;border-radius:6px">Message me on LinkedIn</a></div>
+</section>
+
+<section class="grid">
+<div class="stat"><div class="big">16</div><div class="muted">years in software</div></div>
+<div class="stat"><div class="big">14</div><div class="muted">years on AX and D365 F&amp;O</div></div>
+<div class="stat"><div class="big">MB-500</div><div class="muted">F&amp;O Developer certified</div></div>
+<div class="stat"><div class="big">MB-300</div><div class="muted">Core F&amp;O exam</div></div>
+</section>
+
+<section id="achievements">
+<h2>Achievements</h2>
+<div class="card top">
+<h3>Agent workforce and orchestration</h3>
+<p class="muted">Built a multi-agent solution with specialized agents behind one published agent, secured by a custom Dataverse-based framework. Each agent has a strictly scoped role, preparing for future integration with internal application agents.</p>
+<div class="grid" style="margin-top:18px">
+<div><h3>D365 F&amp;O</h3><p class="muted">Agents for specific operational roles.</p></div>
+<div><h3>Reporting</h3><p class="muted">Two agents on a custom Fabric ontology for business and leadership reporting.</p></div>
+<div><h3>Program knowledge</h3><p class="muted">A SharePoint agent giving the core development team roadmap and background.</p></div>
+<div><h3>Business guidance</h3><p class="muted">A SharePoint agent explaining customizations and prerequisites, also available in the D365 F&amp;O sidecar.</p></div>
+<div><h3>Performance</h3><p class="muted">An application that analyzes Application Insights data using Power Automate, SQL and an AI agent.</p></div>
 </div>
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2750}}'>
-class Component extends DCLogic {
-state = { lang: 'All' };
-renderVals() {
-const all = [{ lang: 'C#' }, { lang: 'Python' }, { lang: 'JavaScript' }];
-const cur = this.state.lang;
-return {
-filters: ['All', 'C#', 'Python', 'JavaScript'].map((l) => ({ label: l, on: l === cur, bg: l === cur ? '#7cc4ff' : '#0b1626', fg: l === cur ? '#0b1626' : '#e8eef7', pick: () => this.setState({ lang: l }) })),
-repos: all.filter((r) => cur === 'All' || r.lang === cur)
-};
-}
-}
-</script>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>Month-end performance</h3><p class="muted">Resolved a posting bottleneck where one legal entity's upload of millions of project invoice records delayed close for all other countries.</p></div>
+<div class="card"><h3>Post-refresh automation</h3><p class="muted">Automated database scripts for user enablement and role assignment, workflow queue cleanup, batch job activation and data scrambling.</p></div>
+<div class="card"><h3>Archiving and maintenance</h3><p class="muted">Designed a utility for lower environments that archives data, then handles index fragmentation based on calculated criteria.</p></div>
+<div class="card"><h3>Enterprise integrations</h3><p class="muted">Architected integrations across SAP SuccessFactors, PeopleSoft and in-house applications, including middleware on Azure Functions.</p></div>
+<div class="card"><h3>E-invoicing</h3><p class="muted">Designed e-invoicing for Bulgaria in its custom format.</p></div>
+</div>
+</section>
+
+<section id="expertise">
+<h2>Core expertise</h2>
+<div class="grid">
+<div class="card"><h3>Enterprise integration analysis</h3><p class="muted">I assess external applications end to end: data ownership, process impact, patterns, security, failure handling and future risks. Load and data volumes are evaluated from the start, with middleware where required to handle peaks reliably.</p></div>
+<div class="card"><h3>Technical expertise</h3><p class="muted">Solution architecture, D365 F&amp;O, CRM and Magento integration, data migration, performance optimization and root-cause analysis.</p></div>
+<div class="card"><h3>Functional expertise</h3><p class="muted">Project accounting, Accounts receivable, Retail and Commerce, Supply Chain Management, HR and Payroll, from a technical perspective.</p></div>
+<div class="card"><h3>Team building and leadership</h3><p class="muted">Build and mentor technical teams, plan development roadmaps and lead team leads to own delivery.</p></div>
+<div class="card"><h3>Security and governance</h3><p class="muted">Role-based access, DLP policies, coding standards, design and code reviews, and release management.</p></div>
+<div class="card"><h3>Cost and planning</h3><p class="muted">Infrastructure cost improvement, budget forecasting and estimation.</p></div>
+</div>
+</section>
+
+<section id="platforms">
+<h2>Platforms and tools</h2>
+<div class="grid">
+<div class="card"><h3>Platforms</h3><div class="chips"><span>D365 F&amp;O</span><span>Dynamics AX</span><span>Retail and Commerce</span><span>Power Platform</span><span>Power Apps</span><span>Power Automate</span><span>Azure</span><span>Microsoft Fabric</span><span>Databricks</span></div></div>
+<div class="card"><h3>Integration and data</h3><div class="chips"><span>Azure Functions</span><span>Logic Apps</span><span>Service Bus</span><span>Event Grid</span><span>API Management</span><span>SQL Server</span><span>DMF</span><span>BYOD</span><span>OneLake</span><span>Power BI</span></div></div>
+<div class="card"><h3>Languages and frameworks</h3><div class="chips"><span>X++</span><span>C#</span><span>T-SQL</span><span>.NET</span><span>Python</span><span>JavaScript</span><span>Angular</span><span>React</span><span>Node.js</span></div></div>
+<div class="card"><h3>AI and delivery</h3><div class="chips"><span>Microsoft Copilot</span><span>MCP</span><span>AI agents</span><span>Application Insights</span><span>Azure DevOps</span><span>Git</span><span>TFS</span><span>CI/CD</span><span>LCS</span></div></div>
+</div>
+</section>
+
+<section id="approach">
+<h2>How I work</h2>
+<div class="grid">
+<div class="card top"><div class="accent">01</div><h3>Blueprint</h3><p class="muted">Fit/Gap assessment, solution design and architecture decisions.</p></div>
+<div class="card top"><div class="accent">02</div><h3>Integrate</h3><p class="muted">APIs, Azure services, load-aware middleware and data migration.</p></div>
+<div class="card top"><div class="accent">03</div><h3>Govern</h3><p class="muted">Design and code reviews, standards, risk and release control.</p></div>
+<div class="card top"><div class="accent">04</div><h3>Optimize</h3><p class="muted">Performance of applications, databases and high-volume processing.</p></div>
+</div>
+</section>
+
+<section id="journey">
+<h2>Journey</h2>
+<div class="step"><div class="accent">2021 – now</div><strong>Technical Architect, D365 F&amp;O · Germany</strong><div class="muted">Architecture, integration, performance, Fabric and AI agent solutions.</div></div>
+<div class="step"><div class="accent">2019 – 2021</div><strong>Lead Technical Architect · Visionet GmbH</strong><div class="muted">Solution and integration design; led development and support teams.</div></div>
+<div class="step"><div class="accent">2015 – 2019</div><strong>Senior Advisory Software Engineer / Associate Technical Architect (Lead) · Systems Limited</strong><div class="muted">Dynamics AX and F&amp;O solutions, including US client projects.</div></div>
+<div class="step"><div class="accent">2010 – 2015</div><strong>Software Engineer to Team Lead · Karachi</strong><div class="muted">.NET, Dynamics AX 2012, SQL and Web APIs.</div></div>
+</section>
+
+<section id="contact" class="row cta">
+<div><h2 style="margin:0">Planning an ERP or integration programme?</h2><p>Let us talk about the architecture.</p></div>
+<a class="btn" href="https://www.linkedin.com/in/sheikhsohailhussain/">Message me on LinkedIn</a>
+</section>
+</div>
 </body>
 </html>
